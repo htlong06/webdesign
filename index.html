@@ -269,6 +269,150 @@ button:hover{transform:translateY(-2px)}
  }
 }
 
+</style><style id="korean-editorial-theme">
+/* KOREAN EDITORIAL / SCROLL STORYTELLING — visual system */
+:root{
+  --rose:#df7958;--pink:#c7dfd3;--pale:#eaf1e9;--ink:#182f3e;--gray:#66747a;
+  --paper:#f5f2e9;--navy:#142d3c;--mint:#c6ded2;--orange:#e17b59;
+  --line:#d8dfd7;--shadow:0 24px 70px rgba(20,45,60,.10);
+}
+html{scroll-behavior:smooth;background:var(--paper);scroll-padding-top:82px}
+body{background:var(--paper);color:var(--ink);font-family:Inter,Pretendard,'Noto Sans KR','Malgun Gothic',sans-serif;line-height:1.8}
+::selection{background:var(--mint);color:var(--navy)}
+header{height:72px;padding:0 clamp(20px,6vw,92px);background:rgba(245,242,233,.92);border-bottom:1px solid rgba(20,45,60,.12);backdrop-filter:blur(18px)}
+header>a{font-size:15px!important;letter-spacing:-.04em;color:var(--navy)!important}
+header>a b{font-weight:850}
+nav{gap:clamp(14px,2.6vw,34px)}
+nav a{font-size:11px!important;letter-spacing:.09em;text-transform:uppercase;color:#52636b!important;transition:color .25s}
+nav a:hover,nav a.is-active{color:var(--orange)!important}
+.progress{height:4px;background:linear-gradient(90deg,var(--mint),var(--orange));box-shadow:0 0 16px rgba(225,123,89,.28)}
+section{scroll-margin-top:72px}
+.eyebrow{color:var(--orange);font-size:10px;letter-spacing:.22em;font-weight:850}
+h2,h3{color:var(--navy)}
+.hero{min-height:calc(100svh - 72px);padding:clamp(75px,11vh,130px) clamp(24px,8vw,130px);color:#f7f3e9;background:var(--navy);isolation:isolate}
+.hero:before{content:"";position:absolute;z-index:-1;width:min(68vw,850px);aspect-ratio:1;border:1px solid rgba(198,222,210,.25);border-radius:50%;right:-13%;top:8%;box-shadow:0 0 0 54px rgba(198,222,210,.035),0 0 0 110px rgba(198,222,210,.025),0 0 0 180px rgba(198,222,210,.018);transform:translateY(var(--hero-shift,0px))}
+.hero:after{content:"";position:absolute;z-index:-1;width:clamp(160px,23vw,330px);aspect-ratio:1;border-radius:50%;right:14%;top:25%;background:radial-gradient(circle at 35% 35%,#e9b18d 0,#df7958 35%,rgba(223,121,88,.1) 72%,transparent 73%);filter:saturate(.82);opacity:.9;animation:orbitGlow 8s ease-in-out infinite alternate}
+.hero .wrap{position:relative;z-index:1;max-width:1120px;margin-left:0}
+.hero .eyebrow{color:var(--mint)}
+.hero h1{font-size:clamp(78px,14vw,190px);line-height:.91;letter-spacing:-.105em;margin:clamp(28px,5vh,58px) 0;color:#f5f2e9;font-weight:850}
+.hero h1 span{color:var(--mint)}
+.hero h2{font-size:clamp(20px,2.3vw,31px);font-weight:550;letter-spacing:-.045em;color:#f5f2e9;margin:32px 0 18px}
+.hero p{max-width:610px;font-size:clamp(14px,1.25vw,17px);line-height:2;color:rgba(245,242,233,.72)}
+.hero .arrow{color:var(--mint);border-color:rgba(198,222,210,.55);font-size:11px;letter-spacing:.13em;text-transform:uppercase;margin-top:38px}
+.hero .arrow:hover{color:#fff;gap:34px}
+@keyframes orbitGlow{from{transform:translate3d(0,-10px,0) scale(.96)}to{transform:translate3d(0,16px,0) scale(1.04)}}
+#story{background:var(--mint);position:relative;overflow:hidden}
+#story:before{content:"01";position:absolute;right:5vw;top:4vw;font-size:clamp(100px,22vw,300px);font-weight:850;letter-spacing:-.12em;line-height:1;color:rgba(20,45,60,.055);pointer-events:none}
+#story .split{position:relative;z-index:1;gap:clamp(42px,9vw,140px);min-height:620px}
+#story h2{font-size:clamp(38px,5.3vw,72px);font-weight:650;letter-spacing:-.075em;line-height:1.17}
+#story p{font-size:15px;line-height:2.05;color:#3e555c}
+#story small{color:#587078}
+.phone{background:#eaf1e9;border:7px solid var(--navy);border-radius:30px;box-shadow:0 35px 90px rgba(20,45,60,.19);transform:rotate(2deg)}
+.phone:before{background:var(--navy)}
+.phone b{color:var(--navy);letter-spacing:.14em}
+.bubble{border-radius:16px 16px 16px 4px;color:var(--navy);box-shadow:0 6px 22px rgba(20,45,60,.06);font-size:13px}
+.bubble.right{background:var(--navy);color:#f5f2e9;border-radius:16px 16px 4px 16px}
+#survey{background:var(--paper);padding-top:clamp(80px,10vw,140px);padding-bottom:clamp(90px,12vw,160px)}
+#survey>.wrap{max-width:1320px}
+#survey>.wrap>h2{font-size:clamp(43px,7vw,88px);letter-spacing:-.085em;font-weight:650;margin:20px 0}
+#survey>.wrap>p{color:#647178;font-size:14px;line-height:1.9}
+#survey>.wrap>p.muted{font-size:11px;color:#87918e;letter-spacing:.04em}
+.scrollgrid{grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:clamp(40px,7vw,112px);margin-top:clamp(35px,6vw,76px)}
+.step{min-height:94vh;padding:clamp(50px,7vh,90px) 0;opacity:.32;transition:opacity .65s ease}
+.step.current{opacity:1}
+.step:before{top:0;right:4px;font-family:Inter,sans-serif;font-weight:850;color:rgba(20,45,60,.055)}
+.step h2{font-size:clamp(32px,4vw,55px);font-weight:650;line-height:1.2;letter-spacing:-.075em;max-width:640px;margin:22px 0 28px}
+.step p{font-size:14px;line-height:2.05;color:#58666b}
+.step .evidence{border-left:2px solid var(--orange);padding:7px 0 7px 18px;color:#344b55}
+.takeaway{border-color:rgba(20,45,60,.18);margin:28px 0;padding:22px 0}
+.takeaway strong{font-family:Inter,sans-serif;color:var(--orange);font-size:clamp(43px,5.8vw,72px);font-weight:750;letter-spacing:-.075em}
+.takeaway span{font-size:12px;color:#67767a}
+.chartsticky{top:calc(50vh - 245px)}
+.chartcard{height:min(500px,calc(100vh - 110px));min-height:410px;background:var(--navy);border:1px solid rgba(198,222,210,.16);border-radius:5px;padding:clamp(22px,3vw,38px);box-shadow:0 34px 90px rgba(20,45,60,.16);color:#f5f2e9}
+.charthead{border-bottom:1px solid rgba(198,222,210,.2);padding-bottom:20px}
+.charthead .eyebrow{color:var(--mint)}
+.charthead b{font-family:Inter,sans-serif;font-size:12px;letter-spacing:.04em;color:#f5f2e9}
+.dot{background:rgba(198,222,210,.25)}
+.dot.on{background:var(--orange);box-shadow:0 0 0 4px rgba(225,123,89,.14)}
+#chartbody{color:#f5f2e9}
+#chartbody h3{color:#f5f2e9;font-size:clamp(22px,2.4vw,30px);font-weight:600;letter-spacing:-.06em}
+#chartbody p,#chartbody small,#chartbody .legend{color:rgba(245,242,233,.62)}
+.chartrow{margin:20px 0}
+.chartlabel{color:#f5f2e9}
+.charttrack{background:rgba(198,222,210,.15);border-radius:2px}
+.segment,.fill{border-radius:2px}
+.segment[style*="#a52d59"],.fill.high{background:var(--orange)!important}
+.segment[style*="#e8a5be"]{background:var(--mint)!important}
+.inline-chart,.related-chart,.chartcard .panel{background:#edf2e9;border:1px solid rgba(20,45,60,.1);border-radius:4px;box-shadow:var(--shadow);padding:clamp(18px,3vw,28px);color:var(--navy)}
+.inline-chart h3,.related-chart h3{font-size:21px;font-weight:650;letter-spacing:-.055em}
+.inline-chart small,.related-chart small,.legend{color:#718087}
+.charttrack{overflow:hidden}
+.findings>div{background:#e5eee5;border-radius:3px}
+.findings strong{color:var(--orange)}
+.findings strong.negative{color:var(--navy)}
+.notice{background:#e7eee7;color:#40545b}
+.insight{border-color:var(--orange);background:#eaf1e9;color:#40545b}
+.step details{background:#edf2e9;border:1px solid #d7e1d8;border-radius:4px}
+.step summary,.related-details>summary{color:var(--navy);font-weight:700}
+.step small{color:#7d8988;font-size:10px}
+.bridge{color:#b95f43!important;font-weight:700;letter-spacing:.04em}
+#related{background:#e9efe7}
+#related>.wrap>h2{font-size:clamp(42px,6vw,76px);font-weight:650;letter-spacing:-.08em}
+.related-item{border-color:rgba(20,45,60,.18)}
+.related-item h2{font-size:clamp(30px,4.3vw,54px);color:var(--navy)}
+.related-item p{color:#58686c;font-size:14px;line-height:2}
+.related-chart{background:#f7f4eb}
+#sources{background:#f5f2e9}
+#sources h2{font-size:clamp(38px,5vw,62px);font-weight:650;letter-spacing:-.075em}
+#sources p,#sources li{color:#5e6c70;font-size:13px}
+.endhold .sticky{background:var(--navy);color:#f5f2e9}
+.endhold .sticky h2,.endhold .sticky h3{color:#f5f2e9}
+.endhold .sticky p{color:rgba(245,242,233,.72)}
+.ending{background:linear-gradient(180deg,rgba(20,45,60,0),var(--navy) 30%,var(--navy));color:#f5f2e9}
+.ending h2,.ending .ending-line{color:var(--mint);font-weight:650;letter-spacing:-.075em}
+.ending p{color:rgba(245,242,233,.72)}
+footer{background:#0e222f;color:#e9eee6;padding:55px clamp(22px,8vw,132px)}
+footer a{color:var(--mint)}
+button{background:var(--navy);color:#f5f2e9;border:1px solid var(--navy);border-radius:3px}
+button:hover{background:var(--orange);border-color:var(--orange)}
+a{color:#b95f43}
+.edit input{border:1px solid #b8c8bf;background:#f7f4eb;color:var(--navy)}
+.editorial-motion .step{transition:opacity .7s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.editorial-motion .step.current{transform:translate3d(0,0,0)}
+@media(min-width:761px){
+ .charts-ready .chartsticky{top:calc(50vh - 245px)}
+ .charts-ready .chartcard{max-height:calc(100vh - 100px);overflow:auto}
+}
+@media(max-width:760px){
+ header{height:62px;padding:0 18px}
+ nav{max-width:70vw;gap:13px}
+ nav a{font-size:10px!important}
+ section{padding:72px 22px}
+ .hero{min-height:calc(92svh - 62px);padding:90px 24px}
+ .hero h1{font-size:clamp(76px,21vw,132px);margin:34px 0}
+ .hero h2{font-size:23px}
+ .hero p{font-size:13px}
+ .hero:before{width:100vw;right:-52vw;top:15%}
+ .hero:after{width:54vw;right:-12vw;top:30%}
+ #story .split{min-height:0;gap:38px}
+ #story h2{font-size:42px}
+ .phone{max-width:310px}
+ #survey{padding-top:80px}
+ #survey>.wrap>h2{font-size:46px}
+ .scrollgrid{display:block}
+ .step{min-height:0;padding:66px 0;opacity:1}
+ .step h2{font-size:35px}
+ .step:before{font-size:100px}
+ .chartsticky{display:none}
+ .inline-chart,.related-chart{padding:17px}
+ .takeaway strong{font-size:50px}
+ .ending h2{font-size:44px}
+ footer{padding:42px 22px}
+}
+@media(prefers-reduced-motion:reduce){
+ .hero:after{animation:none}
+ *,*::before,*::after{scroll-behavior:auto!important;transition:none!important}
+}
 </style></head><body><div class="progress"></div><header><a href="#top"><b>시선의 무게.</b></a><nav><a href="#story">이야기</a><a href="#survey">설문 결과</a><a href="#related">관련 데이터</a><a href="#sources">출처</a></nav></header><main><section class="hero" id="top"><div class="wrap"><div class="eyebrow">2026 · AI DATA STORYTELLING</div><h1>시선의<br/><span>무게.</span></h1><h2>우리는 누구의 기준으로 살아가고 있을까?</h2><p>친구의 한마디에서 시작해 감정과 자신감, 그리고 외모를 가꾸는 선택까지.<br/>여섯 가지 질문을 따라 외모 평가의 이면을 살펴봅니다.</p><a class="arrow" href="#story">이야기 시작하기 ↓</a></div></section><section class="pale" id="story"><div class="wrap split"><div class="reveal"><div class="eyebrow">PROLOGUE / 01</div><h2>그냥 한 말인데,<br/>왜 마음에 남을까?</h2><p>말하는 사람에게는 가벼운 농담일 수 있습니다. 하지만 듣는 사람은 웃으며 대답한 뒤에도 그 말을 떠올릴 수 있습니다. 외모에 대한 사회적 기준은 어떻게 일상의 말이 되고, 그 말은 우리 자신을 바라보는 방식과 어떤 관계가 있을까요?</p><small>오른쪽 대화는 이해를 돕기 위해 구성한 가상 사례입니다.</small></div><div class="phone"><b>친구와의 대화</b><div class="bubble">너 요즘 살 좀 쪘다?</div><div class="bubble right">아… 그래?</div><div class="bubble">그냥 장난이야 ㅎㅎ</div><div class="bubble right">응, 괜찮아.</div></div></div></section><section class="scrolly" id="survey"><div class="wrap"><span class="eyebrow">SIX QUESTIONS / DATA STORY</span><h2>숫자 뒤에 숨은 이야기.</h2><p>대학생 개인 설문에서 시작해, 외모를 바라보는 사회의 기준과 개인의 선택을 살펴봅니다.</p><p class="muted">개인 설문 · 2026.11.11~11.18 응답 20건 · 문항별 응답자 수 별도 표시</p><div class="scrollgrid"><div class="steps"><article class="step" data-i="0"><span class="eyebrow">01 / EVERYDAY</span><h2>평가는 얼마나 가까운 곳에 있을까?</h2><div class="takeaway"><strong>20명 중 15명</strong><span>외모 평가를 받은 횟수를 1회 이상으로 답한 학생</span></div><p>외모에 대한 말은 면접장에서만 들리는 것이 아닙니다. 친구와의 대화나 평범한 만남에서도 쉽게 등장합니다.</p><p class="evidence">평가 횟수 문항에서 20명 중 15명은 1회 이상, 4명은 ‘잘 기억나지 않음’, 1명은 0회라고 답했습니다. 감정 문항에는 1회 이상이라고 답한 15명과 횟수를 잘 기억하지 못한 4명이 응답했습니다.</p>
 <div class="inline-chart"><h3>일상 속 평가 경험과 감정</h3><small>개인 설문 · 문항별 응답자 수 상이</small><div class="waffle" aria-hidden="true"><i style="background:#a52d59"></i><i style="background:#a52d59"></i><i style="background:#a52d59"></i><i style="background:#a52d59"></i><i style="background:#a52d59"></i><i style="background:#a52d59"></i><i style="background:#a52d59"></i><i style="background:#a52d59"></i><i style="background:#a52d59"></i><i style="background:#a52d59"></i><i style="background:#a52d59"></i><i style="background:#a52d59"></i><i style="background:#a52d59"></i><i style="background:#a52d59"></i><i style="background:#a52d59"></i><i style="background:#e8a5be"></i><i style="background:#e8a5be"></i><i style="background:#e8a5be"></i><i style="background:#e8a5be"></i><i style="background:#777780"></i></div><b>15/20명 · 1회 이상 75%</b><div class="legend">1회 이상 15명 · 잘 기억나지 않음 4명 · 0회 1명</div><div class="chartrow"><div class="chartlabel">감정 분포 (n=19)</div><div class="charttrack" style="height:36px"><div class="bar-stack" data-bar-growth="width"><span class="segment" style="width:42.10526315789473%;background:#777780"></span><span class="segment" style="width:36.84210526315789%;background:#e1dce0"></span><span class="segment" style="width:21.052631578947366%;background:#a52d59"></span></div></div><div class="legend">부정 42.1% · 중립 36.8% · 긍정 21.1%</div></div></div><details class="more"><summary>결과 자세히 읽기</summary><p><b>경험은 흔하지만 감정은 하나가 아니다</b><br>감정 문항에 응답한 19명 중 부정적 감정이 8명으로 가장 많았고, 중립은 7명, 긍정은 4명이었습니다. 0회라고 답한 1명은 감정 문항에 응답하지 않았습니다.</p></details><small>개인 설문 · 평가 횟수 n=20 / 감정 n=19</small><p class="bridge">어떤 부분을 평가받았는지에 따라 어떤 감정이 나타났을까요? ↓</p></article><article class="step" data-i="1"><span class="eyebrow">02 / EMOTION</span><h2>평가받은 부위에 따라 어떤 감정이 나타났을까?</h2><div class="takeaway"><strong>6명 중 5명</strong><span>체형·몸무게를 평가받고 부정적인 감정을 느낀 학생</span></div><p>누군가에게는 칭찬이 되는 말도 다른 누군가에게는 불편한 말이 될 수 있습니다. 평가 대상에 따른 감정의 차이를 살펴봅니다.</p><p class="evidence">체형·몸무게 평가 집단 6명 중 5명은 부정적 감정을, 얼굴 평가 집단 6명 중 4명은 긍정적 감정을 보고했습니다.</p>
 <div class="inline-chart"><h3>평가 대상별 감정</h3><small>개인 설문 · 집단별 6명</small><div class="findings"><div><b>체형·몸무게 평가</b><strong class="negative"><span>부정적 감정</span>5 / 6명</strong></div><div><b>얼굴 평가</b><strong><span>긍정적 감정</span>4 / 6명</strong></div></div><div class="legend">각 평가 대상에서 본문에 제시한 감정의 응답 수입니다.</div></div><details class="more"><summary>결과 자세히 읽기</summary><p><b>평가 대상과 감정의 관계</b><br>체형에 대한 말은 이번 표본에서 부정적 감정과 자주 함께 나타났습니다. 그러나 얼굴 평가가 언제나 긍정적이라는 뜻은 아닙니다. 말의 내용, 관계, 상황 등의 영향은 이 집계만으로 구분할 수 없습니다.</p></details><small>개인 설문 교차 집계 · 각 집단 6명</small><p class="bridge">그 감정은 잠깐의 기분으로 끝날까요? ↓</p></article><article class="step" data-i="2"><span class="eyebrow">03 / CONFIDENCE</span><h2>한마디는 자신감에도 남을까?</h2><div class="takeaway"><strong>8명 중 6명</strong><span>부정적 감정과 자신감에 대한 부정적 영향을 함께 보고한 학생</span></div><p>외모에 대한 말이 마음에 남을 때, 그 말은 자신을 바라보는 방식과도 연결될 수 있습니다.</p><p class="evidence">부정적 감정 집단 8명 중 6명은 자신감에 부정적 영향을, 긍정적 감정 집단 4명 중 4명은 긍정적 영향을 보고했습니다.</p>
@@ -506,6 +650,22 @@ choiceButtons.forEach(button => {
     target.scrollIntoView({ behavior: reduced.matches ? 'auto' : 'smooth', block: 'start' });
     history.replaceState(null, '', link.getAttribute('href'));
   }));
+})();
+</script>
+
+<script>
+/* Chapter focus: keep the active data-story chapter visually in focus. */
+(() => {
+  const chapters = [...document.querySelectorAll('#survey .step')];
+  if (!chapters.length || !('IntersectionObserver' in window)) return;
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        chapters.forEach(chapter => chapter.classList.toggle('current', chapter === entry.target));
+      }
+    });
+  }, { rootMargin: '-38% 0px -38% 0px', threshold: 0 });
+  chapters.forEach(chapter => observer.observe(chapter));
 })();
 </script>
 </body></html>
